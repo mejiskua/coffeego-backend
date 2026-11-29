@@ -1,0 +1,19 @@
+{
+  "name": "coffeego-backend",
+  "version": "1.0.0",
+  "description": "REST API Back-end for CoffeeGo online ordering system",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "prisma:generate": "prisma generate"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "prisma": "^5.19.0"
+  }
+}
